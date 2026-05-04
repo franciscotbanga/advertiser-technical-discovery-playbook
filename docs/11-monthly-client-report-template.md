@@ -4,17 +4,17 @@
 >
 > **Length:** 1 page MAX. Anything longer doesn't get read.
 >
-> **Format:** Markdown for prep, then export to PDF or paste into the body of an email — your call based on what the advertiser prefers.
+> **Format:** Markdown for prep, then export to PDF or paste into the body of an email, your call based on what the advertiser prefers.
 
 ---
 
 ## Template
 
 ```markdown
-# TikTok Ads Tracking — Monthly Report
+# TikTok Ads Tracking, Monthly Report
 **Advertiser:** [Name]
 **Pixel ID:** [ID]
-**Reporting period:** [Month YYYY — first to last day]
+**Reporting period:** [Month YYYY, first to last day]
 **Prepared by:** [Your name] · TPS · TikTok For Business
 
 ---
@@ -53,9 +53,9 @@
 
 | Severity | Issue | Status | Owner | Next action / ETA |
 |---|---|---|---|---|
-| 🔴 High | [Description] | Escalated to product on [date] | TikTok Eng | Update by [date] |
-| 🟡 Medium | [Description] | Awaiting client dev deploy | Client dev | Deploy by [date] |
-| 🟢 Low | [Description] | Backlog — non-urgent | TPS | Q2 review |
+| High | [Description] | Escalated to product on [date] | TikTok Eng | Update by [date] |
+| Medium | [Description] | Awaiting client dev deploy | Client dev | Deploy by [date] |
+| Low | [Description] | Backlog, non-urgent | TPS | Q2 review |
 
 ---
 
@@ -63,9 +63,9 @@
 
 What we shipped together this month:
 
-- ✅ [e.g. "Events API server-side integration deployed for Purchase + AddToCart"]
-- ✅ [e.g. "ViewContent added on category pages, improving catalog match"]
-- ✅ [e.g. "Cookie consent integration verified LGPD-compliant"]
+- [e.g. "Events API server-side integration deployed for Purchase + AddToCart"]
+- [e.g. "ViewContent added on category pages, improving catalog match"]
+- [e.g. "Cookie consent integration verified LGPD-compliant"]
 
 ---
 
@@ -73,7 +73,7 @@ What we shipped together this month:
 
 Concrete, prioritized:
 
-1. **High value:** [e.g. "Add Search event to enable site-search retargeting — expected to lift catalog match by ~12%"]
+1. **High value:** [e.g. "Add Search event to enable site-search retargeting, expected to lift catalog match by ~12%"]
 2. **Medium value:** [e.g. "Implement InitiateCheckout to capture funnel drop-off"]
 3. **Long-term:** [e.g. "Plan mobile app pixel rollout for Q3"]
 
@@ -81,15 +81,15 @@ Concrete, prioritized:
 
 ## 7. Upcoming risks / things to watch
 
-- [e.g. "Black Friday is in 6 weeks — recommend implementation freeze 2 weeks before"]
-- [e.g. "iOS 17.4 changes may affect attribution windows — monitoring TikTok's guidance"]
-- [e.g. "Your dev team mentioned a major site replatform in Q1 — let's plan a pixel re-validation"]
+- [e.g. "Black Friday is in 6 weeks, recommend implementation freeze 2 weeks before"]
+- [e.g. "iOS 17.4 changes may affect attribution windows, monitoring TikTok's guidance"]
+- [e.g. "Your dev team mentioned a major site replatform in Q1, let's plan a pixel re-validation"]
 
 ---
 
 ## 8. Next monthly check-in
 
-📅 [Date / time] · [Meeting link or "I'll send invite"]
+[Date / time] · [Meeting link or "I'll send invite"]
 
 If anything urgent comes up before then, message me directly.
 
@@ -110,11 +110,11 @@ If anything urgent comes up before then, message me directly.
 
 ## What NOT to put in a monthly report
 
-- ❌ Fluffy "highlights" without numbers
-- ❌ Apologies for issues — just state status
-- ❌ Internal jargon (`Lark`, `OKR`, internal team names)
-- ❌ Promotional content for other TikTok products (separate email if relevant)
-- ❌ Anything you wouldn't want forwarded to the advertiser's CEO
+- Fluffy "highlights" without numbers
+- Apologies for issues, just state status
+- Internal jargon (`Lark`, `OKR`, internal team names)
+- Promotional content for other TikTok products (separate email if relevant)
+- Anything you wouldn't want forwarded to the advertiser's CEO
 
 ## Cadence reminder
 

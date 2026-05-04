@@ -1,0 +1,17 @@
+{
+  "name": "advertiser-technical-discovery-playbook",
+  "version": "0.1.0",
+  "description": "Trilingual TPS playbook — rendered as a browsable doc site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "marked": "^15.0.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

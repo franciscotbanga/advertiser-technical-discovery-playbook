@@ -1,16 +1,16 @@
-# Templates de E-mail para Clientes — pt-BR
+# Templates de E-mail para Clientes (pt-BR)
 
 > **Quando usar:** Comunicação dia-a-dia com anunciantes brasileiros. Escolha o template que combina com a situação, customize os campos entre colchetes, envie. Tom acolhedor mas preciso. Nunca copie e cole sem revisar.
 
 ---
 
-## 1. Call de descoberta — agendamento
+## 1. Agendar a call de descoberta
 
 **Assunto:** Kickoff técnico rápido para a configuração do seu pixel TikTok
 
 > Oi [Nome],
 >
-> Bem-vindo aos anúncios TikTok — sou seu contato técnico daqui pra frente.
+> Bem-vindo aos anúncios TikTok, sou seu contato técnico daqui pra frente.
 >
 > Pra deixar seu pixel e a Events API rodando com qualidade máxima, gostaria de marcar uma call técnica de 30 minutos. Vamos passar pela sua stack atual de tracking, confirmar o que já está disparando, e identificar ganhos rápidos.
 >
@@ -29,9 +29,9 @@
 
 ---
 
-## 2. Pós-descoberta — resumo dos achados
+## 2. Resumo dos achados pós-descoberta
 
-**Assunto:** Descoberta do pixel TikTok — achados e próximos passos
+**Assunto:** Descoberta do pixel TikTok, achados e próximos passos
 
 > Oi [Nome],
 >
@@ -44,13 +44,13 @@
 > - Events API server-side: [Sim / Ainda não]
 >
 > **Quick wins identificados:**
-> 1. [Achado específico — ex: "O parâmetro `currency` está faltando nos eventos de Purchase. Sem ele, a TikTok não consegue reportar ROAS com precisão. A correção é uma linha de código no snippet do checkout."]
+> 1. [Achado específico, ex: "O parâmetro `currency` está faltando nos eventos de Purchase. Sem ele, a TikTok não consegue reportar ROAS com precisão. A correção é uma linha de código no snippet do checkout."]
 > 2. [Achado 2]
 > 3. [Achado 3]
 >
 > **Próximos passos:**
-> - **Vocês / [dev deles]:** [Ação específica — ex: "Adicionar `currency: 'BRL'` ao evento Purchase até [data]"]
-> - **Eu:** [Ação específica — ex: "Mandar o snippet pro dev até EOD amanhã"]
+> - **Vocês / [dev deles]:** [Ação específica, ex: "Adicionar `currency: 'BRL'` ao evento Purchase até [data]"]
+> - **Eu:** [Ação específica, ex: "Mandar o snippet pro dev até EOD amanhã"]
 > - **Juntos:** Validar na aba Test Events da TikTok depois do deploy
 >
 > Faço follow-up em [data] pra confirmar progresso. Me avisa se tiver algo travando.
@@ -60,16 +60,16 @@
 
 ---
 
-## 3. Problema identificado — correção necessária (o e-mail mais comum)
+## 3. Problema identificado e correção necessária (o e-mail mais comum)
 
-**Assunto:** [Crítico/Importante] Problema no pixel afetando seu reporting — correção rápida
+**Assunto:** [Crítico/Importante] Problema no pixel afetando seu reporting, correção rápida
 
 > Oi [Nome],
 >
-> Heads-up rápido — identifiquei um problema no seu pixel TikTok que está afetando a precisão do seu reporting.
+> Heads-up rápido, identifiquei um problema no seu pixel TikTok que está afetando a precisão do seu reporting.
 >
 > **O que está acontecendo:**
-> Os eventos de Purchase estão sem o parâmetro `currency`. Sem isso, a TikTok não consegue mostrar receita e ROAS em BRL — o que significa que a otimização da campanha está rodando às cegas.
+> Os eventos de Purchase estão sem o parâmetro `currency`. Sem isso, a TikTok não consegue mostrar receita e ROAS em BRL, o que significa que a otimização da campanha está rodando às cegas.
 >
 > **Impacto:**
 > Afeta cerca de [X%] dos eventos de Purchase desde [data]. Gap estimado de reporting: [se souber].
@@ -96,7 +96,7 @@
 
 ---
 
-## 4. Confirmação de implementação — fechando o loop
+## 4. Fechando o loop após a implementação
 
 **Assunto:** Confirmado: correção do pixel está no ar ✓
 
@@ -104,7 +104,7 @@
 >
 > Confirmado: a correção de [currency / event_id / dedup] está no ar e funcionando como esperado.
 >
-> Validei no TikTok Events Manager → aba Diagnostics — o warning que vimos semana passada sumiu. Os últimos [N] eventos todos mostram o campo correto, e o reporting já está preciso desde [data].
+> Validei no TikTok Events Manager → aba Diagnostics, o warning que vimos semana passada sumiu. Os últimos [N] eventos todos mostram o campo correto, e o reporting já está preciso desde [data].
 >
 > **O que mudou:**
 > - [O que o dev fez, em uma frase]
@@ -120,22 +120,22 @@
 
 ---
 
-## 5. Manutenção contínua — check-in proativo
+## 5. Check-in mensal de manutenção
 
-**Assunto:** Seu pixel TikTok — check-up mensal
+**Assunto:** Seu pixel TikTok, check-up mensal
 
 > Oi [Nome],
 >
 > Check-in mensal rápido na sua configuração de tracking TikTok.
 >
 > **Resumo de saúde:**
-> - Eventos do pixel entregues: [X.XXX] — [percentual]% do esperado
-> - Qualidade do match: [percentual]% — [saudável / precisa atenção]
+> - Eventos do pixel entregues: [X.XXX], [percentual]% do esperado
+> - Qualidade do match: [percentual]%, [saudável / precisa atenção]
 > - Match rate da Events API server-side: [percentual]%
-> - Issues abertas: [número — link se tiver alguma]
+> - Issues abertas: [número, link se tiver alguma]
 >
 > **Recomendações pro mês:**
-> 1. [Se houver: ex: "Adicionar ViewContent nas páginas de categoria — melhoraria o catalog matching em ~15%"]
+> 1. [Se houver: ex: "Adicionar ViewContent nas páginas de categoria, melhoraria o catalog matching em ~15%"]
 > 2. [Opcional: ex: "Considerar implementar evento Search pra busca interna do site"]
 >
 > Nada urgente. Me responda se quiser aprofundar em algo.
@@ -145,13 +145,13 @@
 
 ---
 
-## 6. Alerta crítico — eventos pararam de fluir
+## 6. Alerta crítico quando eventos param de fluir
 
-**Assunto:** 🚨 URGENTE — Eventos TikTok pararam pra [Nome do Anunciante]
+**Assunto:** URGENTE, Eventos TikTok pararam pra [Nome do Anunciante]
 
 > Oi [Nome],
 >
-> Heads-up — a TikTok parou de receber eventos do seu pixel desde [data/hora]. As campanhas continuam gastando mas a otimização está voando às cegas no momento.
+> Heads-up, a TikTok parou de receber eventos do seu pixel desde [data/hora]. As campanhas continuam gastando mas a otimização está voando às cegas no momento.
 >
 > **O que estou vendo:**
 > - Último evento bem-sucedido: [timestamp]
@@ -162,16 +162,16 @@
 > 1. Mudou alguma coisa no site nas últimas [X] horas? (Deploy, atualização de plugin, mudança de tema, mudança no GTM)
 > 2. Você tem 15 minutos hoje pra investigar comigo?
 >
-> Estou disponível [horários] — escolha o que funciona melhor e resolvemos isso no mesmo dia.
+> Estou disponível [horários], escolha o que funciona melhor e resolvemos isso no mesmo dia.
 >
 > [Seu nome]
 > [Telefone / WhatsApp para contato urgente]
 
 ---
 
-## 7. Update de escalação — quando esperando engineering
+## 7. Update enquanto a engenharia investiga
 
-**Assunto:** Atualização do seu ticket [tipo do problema] — review da engenharia
+**Assunto:** Atualização do seu ticket [tipo do problema], review da engenharia
 
 > Oi [Nome],
 >
@@ -184,7 +184,7 @@
 >
 > **O que fiz nesse meio tempo:**
 > - [Workaround 1 se houver]
-> - [Confirmei que o problema não está do seu lado — lista do que verifiquei]
+> - [Confirmei que o problema não está do seu lado, lista do que verifiquei]
 >
 > **O que você pode fazer:**
 > - [Ou "Nada do seu lado por enquanto" ou ação específica]
@@ -196,9 +196,9 @@
 
 ---
 
-## 8. Resolução — fechando ticket escalado
+## 8. Resolução de um ticket escalado
 
-**Assunto:** Resolvido: [tipo do problema] — recap completo
+**Assunto:** Resolvido: [tipo do problema], recap completo
 
 > Oi [Nome],
 >
@@ -215,12 +215,12 @@
 > - [Do seu lado: o que seu dev precisou fazer, se algo]
 >
 > **Validação:**
-> [Como confirmamos que está corrigido — aba Test Events, event_ids específicos, etc.]
+> [Como confirmamos que está corrigido, aba Test Events, event_ids específicos, etc.]
 >
 > **Daqui pra frente:**
 > [Qualquer monitoramento ou follow-up necessário]
 >
-> Tempo total de resolução: [X dias]. Obrigado pela paciência e pelos detalhes ao longo do caminho — facilitaram muito o diagnóstico.
+> Tempo total de resolução: [X dias]. Obrigado pela paciência e pelos detalhes ao longo do caminho, facilitaram muito o diagnóstico.
 >
 > Abraços,
 > [Seu nome]
@@ -229,9 +229,9 @@
 
 ## Notas de tom & voz
 
-- **Liderar com o "o quê" antes do "por quê".** Anunciantes batem o olho — entrega o headline primeiro.
+- **Liderar com o "o quê" antes do "por quê".** Anunciantes batem o olho, entrega o headline primeiro.
 - **Ser específico.** "Afeta ~12% dos eventos desde 1º de junho" é melhor do que "pode estar afetando alguns eventos."
 - **Mostrar o trabalho.** Mencionar o que verificou, não só o que achou.
-- **Nunca prometer prazo que não pode cumprir.** "Te atualizo em [data]" — e atualize de verdade.
+- **Nunca prometer prazo que não pode cumprir.** "Te atualizo em [data]", e atualize de verdade.
 - **Pular jargão quando der.** "ROAS" é OK; "deduplicação via matching de event_id" precisa de contexto.
-- **Sem aberturas com floreio.** "Espero que esteja bem" — pula. Eles querem o headline.
+- **Sem aberturas com floreio.** "Espero que esteja bem", pula. Eles querem o headline.

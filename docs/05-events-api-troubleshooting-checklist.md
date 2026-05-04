@@ -14,12 +14,12 @@
 - [ ] Token is the long-lived access token from Events Manager → Settings (not an Ads API token)
 - [ ] Token has not expired (these can be revoked from the UI)
 - [ ] `pixel_code` (in `event_source_id` field) matches the actual TikTok Pixel ID for the website
-  - *Common mistake: testing in advertiser A's account but pointing at advertiser B's pixel ID*
+ - *Common mistake: testing in advertiser A's account but pointing at advertiser B's pixel ID*
 
 ## 2. Endpoint & request shape
 
 - [ ] POSTing to `https://business-api.tiktok.com/open_api/v1.3/event/track/`
-- [ ] Using v1.3 (not v1.2 or older — deprecated)
+- [ ] Using v1.3 (not v1.2 or older, deprecated)
 - [ ] `Content-Type: application/json` header
 - [ ] Request body is valid JSON (no trailing commas, escaped quotes correct)
 - [ ] Top-level structure correct: `{ event_source, event_source_id, data: [...], test_event_code? }`
@@ -31,10 +31,10 @@
 For each event in the `data` array:
 
 - [ ] `event` uses TikTok's standard taxonomy:
-  - `CompletePayment` (NOT "Purchase")
-  - `CompleteRegistration` (NOT "Lead", "Signup", or "Subscribe")
-  - `AddToCart`, `ViewContent`, `Search`, `InitiateCheckout`, `AddToWishlist`, `AddPaymentInfo`
-  - Custom events allowed but won't show in standard reports
+ - `CompletePayment` (NOT "Purchase")
+ - `CompleteRegistration` (NOT "Lead", "Signup", or "Subscribe")
+ - `AddToCart`, `ViewContent`, `Search`, `InitiateCheckout`, `AddToWishlist`, `AddPaymentInfo`
+ - Custom events allowed but won't show in standard reports
 - [ ] `event_time` is Unix epoch SECONDS (10 digits like `1714500000`, NOT 13-digit milliseconds)
 - [ ] `event_id` present and unique per event instance
 - [ ] `event_id` matches the corresponding pixel-side `event_id` (CRITICAL for dedup)
@@ -67,8 +67,8 @@ For Purchase / CompletePayment specifically:
 ## 7. Test event flow
 
 - [ ] During development: `test_event_code` set in the request body
-  - Routes events to "Test Events" tab, NOT to live attribution
-  - Get the code from Events Manager → your pixel → Test Events tab
+ - Routes events to "Test Events" tab, NOT to live attribution
+ - Get the code from Events Manager → your pixel → Test Events tab
 - [ ] Test event arrives in Events Manager → Test Events tab within ~5 seconds
 - [ ] Response from TikTok: HTTP 200 + body `{ "code": 0, "message": "OK", "request_id": "...", "data": {} }`
 - [ ] In production: `test_event_code` REMOVED from request body
@@ -116,20 +116,20 @@ If TikTok reports low match rate (Events Manager → Overview):
 For each suspect event payload, run through:
 
 ```bash
-# Validate locally — catches issues before they hit TikTok
+# Validate locally, catches issues before they hit TikTok
 curl -X POST http://localhost:3000/diagnose \
-  -H "Content-Type: application/json" \
-  -d @suspect-event.json
+ -H "Content-Type: application/json" \
+ -d @suspect-event.json
 
 # Check shape mapping to TikTok format
 curl -X POST http://localhost:3000/forward \
-  -H "Content-Type: application/json" \
-  -d @suspect-event.json
+ -H "Content-Type: application/json" \
+ -d @suspect-event.json
 
 # Batch audit when you have many events
 curl -X POST http://localhost:3000/audit \
-  -H "Content-Type: application/json" \
-  -d '{"events": [...]}'
+ -H "Content-Type: application/json" \
+ -d '{"events": [...]}'
 ```
 
 ---
@@ -137,7 +137,7 @@ curl -X POST http://localhost:3000/audit \
 ## After the audit
 
 ```
-EVENTS API AUDIT — [Advertiser Name] — [Date]
+EVENTS API AUDIT, [Advertiser Name], [Date]
 Pixel ID: ___________________________
 Token last regenerated: ____________
 

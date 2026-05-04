@@ -1,10 +1,10 @@
-# Escalation Template — Product / Engineering
+# Escalation Template for Product & Engineering
 
 > **When to use:** You've exhausted what TPS can fix from the outside (advertiser-side audits, client guidance, retries) and the issue requires action from TikTok's product or engineering teams. Do NOT escalate before exhausting the client-side troubleshooting checklists.
 >
 > **Audience:** TikTok internal product/eng teams. Always English (internal lingua franca).
 >
-> **Channel:** Internal ticketing system (Lark / Jira / whatever the team uses) — never escalate via casual chat.
+> **Channel:** Internal ticketing system (Lark / Jira / whatever the team uses), never escalate via casual chat.
 
 ---
 
@@ -12,7 +12,7 @@
 
 ```
 ═══════════════════════════════════════════════════════════════════════
-TPS ESCALATION — [Severity: Critical / High / Medium / Low]
+TPS ESCALATION: [Severity: Critical / High / Medium / Low]
 ═══════════════════════════════════════════════════════════════════════
 
 ADVERTISER: [name]
@@ -41,14 +41,14 @@ WHAT THE ADVERTISER SEES:
 - Symptom they report:
 - Screenshot/recording: [link]
 - When did it start: [date/time]
-- Have they made changes recently: yes/no — [details]
+- Have they made changes recently: yes/no, [details]
 
 ──────────────────────────────────────────────────────────────────────
 WHAT I'VE INVESTIGATED:
 ──────────────────────────────────────────────────────────────────────
 1. Discovery: [findings from questionnaire]
-2. Pixel audit: [pass/fail per section] — see attached findings doc
-3. Events API audit: [pass/fail per section] — see attached findings doc
+2. Pixel audit: [pass/fail per section], see attached findings doc
+3. Events API audit: [pass/fail per section], see attached findings doc
 4. MMP audit (if applicable): [pass/fail]
 5. Reproduced in test environment: yes/no
 6. Reviewed TikTok Events Manager → Diagnostics tab: [findings]
@@ -57,8 +57,8 @@ WHAT I'VE INVESTIGATED:
 EVIDENCE:
 ──────────────────────────────────────────────────────────────────────
 - TikTok request_ids of failing events (last 5):
-  - request_id: ____ → response code: ____ → message: ____
-  - ...
+ - request_id: ____ → response code: ____ → message: ____
+ - ...
 - Sample broken event payload: [attached or inline]
 - Expected vs actual response from /event/track/: [diff]
 - Events Manager screenshots showing the issue: [link]
@@ -66,8 +66,8 @@ EVIDENCE:
 ──────────────────────────────────────────────────────────────────────
 WHAT I'VE RULED OUT:
 ──────────────────────────────────────────────────────────────────────
-- [Hypothesis 1] — eliminated because [reason]
-- [Hypothesis 2] — eliminated because [reason]
+- [Hypothesis 1], eliminated because [reason]
+- [Hypothesis 2], eliminated because [reason]
 (This section saves engineering hours by closing dead ends upfront.)
 
 ──────────────────────────────────────────────────────────────────────
@@ -79,10 +79,10 @@ HYPOTHESIS (what I think is happening):
 WHAT I'M ASKING FROM PRODUCT/ENGINEERING:
 ──────────────────────────────────────────────────────────────────────
 - [Specific action: e.g. "Check why pixel D7AJ10... is not deduplicating
-   when event_ids match across pixel and Events API"]
+  when event_ids match across pixel and Events API"]
 - [Specific data: e.g. "Pull internal logs for request_ids X, Y, Z"]
 - [Specific fix request: e.g. "Confirm v1.3 endpoint is enforcing currency
-   ISO validation — advertiser is sending lowercase 'brl' and not seeing rejection"]
+  ISO validation, advertiser is sending lowercase 'brl' and not seeing rejection"]
 
 ──────────────────────────────────────────────────────────────────────
 ADVERTISER COMMUNICATION STATUS:
@@ -121,26 +121,26 @@ Use these definitions, not your own:
 
 ## Things to attach (always)
 
-1. **Findings doc** — the per-section audit output from the checklists
-2. **Sample broken event payload** — the actual JSON, not a description
-3. **TikTok response** — what /event/track/ returned, including request_id
-4. **Events Manager screenshot** — showing the symptom
-5. **Discovery notes** — relevant excerpts from the discovery call
+1. **Findings doc**, the per-section audit output from the checklists
+2. **Sample broken event payload**, the actual JSON, not a description
+3. **TikTok response**, what /event/track/ returned, including request_id
+4. **Events Manager screenshot**, showing the symptom
+5. **Discovery notes**, relevant excerpts from the discovery call
 
 ---
 
 ## Things to NEVER do in escalations
 
-- ❌ Forward the advertiser's email verbatim ("FYI from client") — synthesize
-- ❌ Skip the "what I've ruled out" section — wastes eng time
-- ❌ Mark Critical when it's High — boy who cried wolf
-- ❌ Re-escalate the same ticket 3 times — instead, reply to the existing thread with new evidence
-- ❌ Promise the advertiser an ETA before product/eng has acknowledged
-- ❌ Share advertiser's PII or credentials in the escalation (always redact)
+- Forward the advertiser's email verbatim ("FYI from client"), synthesize
+- Skip the "what I've ruled out" section, wastes eng time
+- Mark Critical when it's High, boy who cried wolf
+- Re-escalate the same ticket 3 times, instead, reply to the existing thread with new evidence
+- Promise the advertiser an ETA before product/eng has acknowledged
+- Share advertiser's PII or credentials in the escalation (always redact)
 
 ---
 
-## After escalating — your job is NOT done
+## After escalating, your job is NOT done
 
 - [ ] Acknowledge to the advertiser within 1 hour: *"I've escalated this internally. Will update you by [date] with progress."*
 - [ ] Set yourself a follow-up reminder for the SLA

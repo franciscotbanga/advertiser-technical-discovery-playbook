@@ -11,13 +11,13 @@
 ## 1. Pixel installation
 
 - [ ] Pixel snippet present in `<head>` of every page (not just checkout)
-  - *If only on checkout: PageView and ViewContent are missing → no funnel attribution*
+ - *If only on checkout: PageView and ViewContent are missing → no funnel attribution*
 - [ ] Pixel ID matches what's configured in TikTok Events Manager
-  - *Common mistake: copy-pasted pixel ID from another account/test pixel*
+ - *Common mistake: copy-pasted pixel ID from another account/test pixel*
 - [ ] No syntax errors in the snippet (TikTok Pixel Helper will flag these)
 - [ ] Pixel loads BEFORE GTM or other tag managers if they manage other pixels (load order matters for race conditions)
 - [ ] Only ONE TikTok pixel firing per page
-  - *If multiple: every event gets sent twice → double-counted*
+ - *If multiple: every event gets sent twice → double-counted*
 - [ ] No conflicting `ttq.load()` calls (some platforms install via app + customer also adds it manually)
 
 ## 2. PageView
@@ -52,7 +52,7 @@
 
 - [ ] Fires on the order confirmation page (post-payment)
 - [ ] Does NOT fire on page reload (use idempotency / sessionStorage to prevent re-firing)
-- [ ] Includes `value` = order total (decide: gross vs net vs subtotal — be consistent)
+- [ ] Includes `value` = order total (decide: gross vs net vs subtotal, be consistent)
 - [ ] Includes `currency` (ISO 4217: BRL, USD, MXN, EUR, etc.)
 - [ ] Includes `contents` array with each purchased item: `content_id`, `quantity`, `price`
 - [ ] Includes a unique `event_id` (order number is a good choice)
@@ -68,7 +68,7 @@
 
 - [ ] `event_id` present and unique per event instance
 - [ ] `event_time` (if explicitly set) is Unix epoch SECONDS (not milliseconds)
-- [ ] User identifiers (email, phone) — if sent — are SHA-256 hashed
+- [ ] User identifiers (email, phone), if sent, are SHA-256 hashed
 - [ ] Email normalized: lowercased + trimmed BEFORE hashing
 - [ ] Phone normalized: digits-only including country code BEFORE hashing
 - [ ] No raw PII in any pixel call (this would be both rejected and a compliance violation)
@@ -88,7 +88,7 @@
 
 ## 11. Cross-checks
 
-- [ ] TikTok Events Manager → "Diagnostics" tab — no critical warnings
+- [ ] TikTok Events Manager → "Diagnostics" tab, no critical warnings
 - [ ] Match rate (Events Manager → Overview) is acceptable (>50% is healthy for hashed PII)
 - [ ] Event delivery rate >95% in last 7 days
 - [ ] No events flagged as "duplicate" by TikTok's dedup system
@@ -97,11 +97,11 @@
 
 | Platform | Watch out for |
 |---|---|
-| **Shopify** | Default app installation may use older pixel snippet — verify version. Customer Events API in Shopify can double-fire. |
-| **Vtex** | Custom checkout often skips standard ttq calls — needs manual integration in checkout-vtex-spa-ui-i18n. |
-| **Nuvemshop** | TikTok app from Nuvemshop store sometimes doesn't pass `event_id` — verify before claiming dedup works. |
-| **WooCommerce** | Conflict with WC's `wc_add_to_cart_message_html` — AddToCart can double-fire on Ajax cart updates. |
-| **Webflow** | No native server-side option — Events API requires external integration (Stape, Cloudflare worker). |
+| **Shopify** | Default app installation may use older pixel snippet, verify version. Customer Events API in Shopify can double-fire. |
+| **Vtex** | Custom checkout often skips standard ttq calls, needs manual integration in checkout-vtex-spa-ui-i18n. |
+| **Nuvemshop** | TikTok app from Nuvemshop store sometimes doesn't pass `event_id`, verify before claiming dedup works. |
+| **WooCommerce** | Conflict with WC's `wc_add_to_cart_message_html`, AddToCart can double-fire on Ajax cart updates. |
+| **Webflow** | No native server-side option, Events API requires external integration (Stape, Cloudflare worker). |
 | **GTM** | Triggers based on dataLayer must include event_id from a reliable source (order ID, not random) |
 
 ---
@@ -111,7 +111,7 @@
 Document findings in this format:
 
 ```
-PIXEL AUDIT — [Advertiser Name] — [Date]
+PIXEL AUDIT, [Advertiser Name], [Date]
 Pixel ID: ___________________________
 
 CRITICAL (will block attribution):

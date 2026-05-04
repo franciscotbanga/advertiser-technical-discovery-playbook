@@ -1,8 +1,8 @@
-# Mobile Measurement Partner (MMP) Checklist — AppsFlyer & Adjust
+# Mobile Measurement Partner (MMP) Checklist for AppsFlyer & Adjust
 
-> **When to use:** Advertiser is running TikTok app-install or app-engagement campaigns. Mobile attribution is fundamentally different from web — events flow through an MMP (AppsFlyer, Adjust, Branch, Singular), NOT directly to TikTok.
+> **When to use:** Advertiser is running TikTok app-install or app-engagement campaigns. Mobile attribution is a different beast from web. Events flow through an MMP (AppsFlyer, Adjust, Branch, Singular), not directly to TikTok.
 >
-> **Honest scope note:** Mobile attribution is a deep specialty. This checklist covers the most common failure modes; complex setups (e.g. cross-app attribution, advanced SKAdNetwork postbacks) need a mobile-attribution specialist.
+> **A note on scope:** Mobile attribution is a deep specialty. This checklist covers the most common failure modes. Complex setups like cross-app attribution and advanced SKAdNetwork postbacks need a mobile-attribution specialist.
 >
 > **Time:** ~30 minutes per advertiser.
 
@@ -12,8 +12,8 @@
 
 - [ ] Advertiser has an active AppsFlyer or Adjust account
 - [ ] TikTok is enabled as an integrated partner in the MMP dashboard
-  - **AppsFlyer:** Configuration → Integrated Partners → TikTok (Activate)
-  - **Adjust:** Network setup → TikTok (Activate)
+ - **AppsFlyer:** Configuration → Integrated Partners → TikTok (Activate)
+ - **Adjust:** Network setup → TikTok (Activate)
 - [ ] App ID(s) registered in both the MMP and in TikTok For Business
 - [ ] TikTok Ads account properly linked (advertiser_id matches both sides)
 
@@ -21,7 +21,7 @@
 
 - [ ] MMP SDK integrated in the iOS app (CocoaPods/SPM/Carthage)
 - [ ] MMP SDK integrated in the Android app (Gradle)
-- [ ] SDK initialized in `AppDelegate` (iOS) / `Application.onCreate` (Android) — BEFORE any tracking calls
+- [ ] SDK initialized in `AppDelegate` (iOS) / `Application.onCreate` (Android), BEFORE any tracking calls
 - [ ] Dev key / API key correct (not test key in production)
 - [ ] Latest SDK version (or within 2 minor versions of latest)
 
@@ -36,7 +36,7 @@
 ## 4. SKAdNetwork (Apple's privacy-preserving attribution)
 
 - [ ] `SKAdNetworkItems` in Info.plist includes TikTok's network ID (`238da6jt44.skadnetwork`, `7pj8xy682b.skadnetwork`, `cstr6suwn9.skadnetwork`)
-- [ ] Conversion value model defined (TikTok recommends a model — not arbitrary)
+- [ ] Conversion value model defined (TikTok recommends a model, not arbitrary)
 - [ ] SKAN postbacks reaching TikTok within the 24-hour window
 - [ ] AppsFlyer/Adjust SK4 (multi-postback) configured if using SKAN 4
 - [ ] Conversion value mapping documented for the team
@@ -44,12 +44,12 @@
 ## 5. Postbacks & event mapping
 
 - [ ] Standard events mapped to TikTok event names:
-  - Install → `Install` (auto)
-  - Purchase → `CompletePayment`
-  - Registration → `CompleteRegistration`
-  - Add to Cart → `AddToCart`
-  - View Content → `ViewContent`
-  - Subscription → `Subscribe`
+ - Install → `Install` (auto)
+ - Purchase → `CompletePayment`
+ - Registration → `CompleteRegistration`
+ - Add to Cart → `AddToCart`
+ - View Content → `ViewContent`
+ - Subscription → `Subscribe`
 - [ ] Revenue events include `value` and `currency` parameters
 - [ ] In-app purchase events fire on PURCHASE confirmation (not on tap-to-buy)
 - [ ] Postback URLs configured for each event you care about
@@ -82,11 +82,11 @@
 
 | Platform | Watch out for |
 |---|---|
-| **AppsFlyer** | "Re-engagement" vs "Re-attribution" windows — easy to mis-configure. Conversion event names are case-sensitive in S2S postbacks. |
-| **Adjust** | Custom event tokens must match what TikTok expects — copy-paste errors common. SKAN setup separate from S2S. |
-| **iOS 14.5+** | Many advertisers don't realize that without ATT consent, only SKAN data flows — if SKAN isn't set up, attribution is essentially broken. |
-| **Android Privacy Sandbox** | Coming changes will affect Android attribution similarly to iOS — start watching for advertisers' readiness. |
-| **In-app browser** | TikTok's in-app browser sometimes breaks deep links — needs special handling. |
+| **AppsFlyer** | "Re-engagement" vs "Re-attribution" windows, easy to mis-configure. Conversion event names are case-sensitive in S2S postbacks. |
+| **Adjust** | Custom event tokens must match what TikTok expects, copy-paste errors common. SKAN setup separate from S2S. |
+| **iOS 14.5+** | Many advertisers don't realize that without ATT consent, only SKAN data flows, if SKAN isn't set up, attribution is essentially broken. |
+| **Android Privacy Sandbox** | Coming changes will affect Android attribution similarly to iOS, start watching for advertisers' readiness. |
+| **In-app browser** | TikTok's in-app browser sometimes breaks deep links, needs special handling. |
 
 ## 10. Documentation links to share with advertisers
 
@@ -100,7 +100,7 @@
 ## After the audit
 
 ```
-MMP AUDIT — [Advertiser Name] — [Date]
+MMP AUDIT, [Advertiser Name], [Date]
 MMP: AppsFlyer / Adjust / Branch / Singular / Other
 App ID(s): __________
 SKAN configured: yes / no / partial
