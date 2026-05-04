@@ -4,13 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Advertiser Technical Discovery Playbook · TPS Brasil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    /* ============================================================
-       Booklet aesthetic — printed implementation manual.
-       Cream paper, serif body, mono code. No gradients, no float
-       cards. Design references: Pelican paperback typography,
-       O'Reilly tech books, Pamphlet Architecture zines.
-       ============================================================ */
+    /* Typography: IBM Plex Sans for body and headings, IBM Plex Mono for
+       code and chrome. Picked deliberately for the squared, slightly
+       engineering-feeling letterforms. Falls back to Helvetica Neue and
+       common system fonts if Plex doesn't load. */
     :root {
       --paper:        #F4EEDE;   /* warm cream background */
       --page:         #FBF7EB;   /* slightly lighter "page" surface */
@@ -31,7 +32,7 @@
       min-height: 100vh;
       color: var(--ink);
       background: var(--paper);
-      font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, "Times New Roman", serif;
+      font-family: "IBM Plex Sans", "Helvetica Neue", Helvetica, "Segoe UI", Arial, sans-serif;
       font-size: 16px;
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -73,7 +74,7 @@
       margin-bottom: 8px;
     }
     aside .imprint .edition {
-      font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
       font-size: 10px;
       color: var(--ink-muted);
       letter-spacing: 0.04em;
@@ -98,7 +99,7 @@
       gap: 8px;
     }
     aside ol li .ch-no {
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
       font-size: 10.5px;
       color: var(--ink-muted);
       flex-shrink: 0;
@@ -151,10 +152,10 @@
       font-variant: small-caps;
       letter-spacing: 0.08em;
       color: var(--ink-muted);
-      font-family: Charter, Georgia, serif;
+      font-family: "IBM Plex Sans", "Helvetica Neue", sans-serif;
     }
     .running-head .filename {
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
       letter-spacing: 0;
       font-variant: normal;
       text-transform: none;
@@ -164,7 +165,7 @@
     /* ==== Markdown content styling ==== */
     .content { color: var(--ink); }
     .content h1 {
-      font-family: Charter, Georgia, serif;
+      font-family: "IBM Plex Sans", "Helvetica Neue", sans-serif;
       font-size: 28px;
       font-weight: 700;
       line-height: 1.15;
@@ -185,9 +186,9 @@
       line-height: 1.25;
     }
     .content h3 {
-      font-size: 16px;
-      font-weight: 700;
-      font-style: italic;
+      font-size: 15px;
+      font-weight: 600;
+      letter-spacing: -0.005em;
       margin: 22px 0 6px 0;
     }
     .content h4 {
@@ -225,7 +226,7 @@
       accent-color: var(--accent);
     }
     .content code {
-      font-family: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
       font-size: 0.88em;
       background: var(--code-bg);
       padding: 1px 4px;
@@ -236,7 +237,7 @@
       border: 1px solid var(--rule);
       padding: 12px 14px;
       overflow-x: auto;
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
       font-size: 12.5px;
       line-height: 1.5;
       margin: 12px 0;
@@ -254,9 +255,10 @@
       height: 14px;
     }
     .content hr::after {
-      content: "❦";  /* aldus leaf — classic book section divider */
+      content: "■ ■ ■";  /* three squares — sharp section divider */
       color: var(--accent);
-      font-size: 14px;
+      font-size: 8px;
+      letter-spacing: 6px;
     }
     .content table {
       border-collapse: collapse;
@@ -300,7 +302,7 @@
       padding: 4px 8px;
       border: 1px solid var(--rule);
       background: var(--paper);
-      font-family: Charter, Georgia, serif;
+      font-family: "IBM Plex Sans", "Helvetica Neue", sans-serif;
       font-size: 12px;
       transition: background 0.1s;
     }
@@ -337,7 +339,7 @@
       margin-bottom: 12px;
     }
     .cover h1 {
-      font-family: Charter, Georgia, serif;
+      font-family: "IBM Plex Sans", "Helvetica Neue", sans-serif;
       font-size: 40px;
       font-weight: 700;
       line-height: 1.1;
@@ -352,7 +354,8 @@
     }
     .cover .ornament {
       color: var(--accent);
-      font-size: 20px;
+      font-size: 10px;
+      letter-spacing: 8px;
       margin: 24px 0;
     }
     .cover .author {
@@ -364,7 +367,7 @@
     }
     .cover .imprint-line {
       margin-top: 8px;
-      font-family: ui-monospace, "SF Mono", Menlo, monospace;
+      font-family: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
       font-size: 10px;
       color: var(--ink-muted);
       letter-spacing: 0.05em;
@@ -504,7 +507,7 @@
           <div class="pretitle">A field guide</div>
           <h1>Advertiser Technical<br>Discovery Playbook</h1>
           <div class="subtitle">For TPS work with Brazilian and LATAM advertisers on TikTok Pixel and Events API</div>
-          <div class="ornament">❦</div>
+          <div class="ornament">■ ■ ■</div>
           <p style="max-width: 480px; margin: 0 auto 28px auto; color: var(--ink-muted);">
             Eleven chapters. Questionnaires, audit checklists, escalation templates, and client emails. In three languages. For the human side of the work.
           </p>
